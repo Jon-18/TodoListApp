@@ -1,0 +1,69 @@
+  .navbar {
+    display: flex;
+    max-width: 100vw;
+    align-items: center;
+    margin: 0 auto;
+    border-bottom: 1px solid #f2f2f2;
+    padding: 1em;
+    margin-left: 2em;
+    font-family: 'Roboto', sans-serif;
+  }
+
+  .navbar h1 {
+    font-size: 2em;
+    cursor: pointer;
+    padding: 20px;
+  }
+
+  .navbar .links {
+    margin-left: auto;
+    padding: 1em;
+  }
+
+  .links a {
+    margin-right: 1em;
+    text-decoration: none;
+    color: black;
+    cursor: pointer;
+    font-size: 1.5em;
+    font-weight: bold;
+  }
+
+
+  
+/* Mobile: 344px–720px */
+@media (min-width: 344px) and (max-width: 720px) {
+  .navbar {
+    margin: auto;
+    border-bottom: 1px solid #f2f2f2;
+    font-family: 'Roboto', sans-serif;
+  }
+
+  .links a {
+    font-size: 0.9em;
+  }
+}
+
+/* Tablet: 720px–1000px */
+@media (min-width: 721px) and (max-width: 1000px) {
+  .navbar {
+    padding: 0.8em;
+    margin-left: 1em;
+  }
+
+  .links a {
+    font-size: 1.1em;
+    margin-right: 0.8em;
+  }
+}
+
+/* Medium desktop: 1001px–1370px */
+@media (min-width: 1001px) and (max-width: 1370px) {
+  .navbar {
+    margin-left: 1.5em;
+  }
+
+  .links a {
+    font-size: 1.5em;
+  }
+}

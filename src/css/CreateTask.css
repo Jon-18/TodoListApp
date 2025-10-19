@@ -1,0 +1,129 @@
+
+.create-task {
+  margin: 3em 2em;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  outline: none;
+}
+
+.create-task label {
+  display: block;
+  font-size: 1.4em;
+  font-weight: 500;
+  margin-bottom: 1em;
+  width: 100%;
+  max-width: 30em;
+}
+
+.create-task input,
+.create-task textarea {
+  border-color: #252525;
+  border-top: none;
+  border-left: none;
+  border-right: none;
+  outline: none;
+  padding: 0.2em 1em;
+  margin-bottom: 2em;
+  width: 100%;
+  max-width: 30em;
+  box-sizing: border-box;
+}
+
+.create-task input {
+  height: 3em;
+}
+
+.create-task textarea {
+  height: 6em;
+  resize: vertical;
+}
+
+.create-task button {
+  background-color: rgb(60, 60, 60);
+  color: rgba(212, 212, 212, 0.842);
+  border-radius: 0.5em;
+  cursor: pointer;
+  outline: none;
+  border: none;
+  font-size: 1em;
+  font-weight: bold;
+  padding: 1em 2em;
+  margin-top: 1em;
+}
+
+.create-task button:hover {
+  background-color: rgb(40, 40, 40);
+}
+
+.create-task button:focus {
+  background-color: rgb(30, 30, 30);
+}
+
+
+@media (max-width: 1000px) and (max-width: 1370px) {
+  
+  .create-task {
+    margin: 2em 1em;
+  }
+
+  .create-task label{
+    font-size: 2.1em;
+  }
+  .create-task input,
+  .create-task textarea {
+    max-width: 90%;
+  }
+
+  .create-task label {
+    max-width: 90%;
+  }
+
+  .create-task button{
+    font-size: 1.4em;
+  }
+}
+
+@media (min-width: 721px) and (max-width: 1000px) {
+
+    .create-task {
+    margin: 1em 1em;
+  }
+  .create-task label{
+    font-size: 1em;
+  }
+
+  .create-task input,
+  .create-task textarea {
+    font-size: 1em;
+    padding: 0.5em;
+  }
+
+  .create-task button {
+    width: 100%;
+    max-width: 20em;
+    padding: 1em;
+  }
+}
+
+@media (min-width: 344px) and (max-width: 720px){
+  .create-task {
+    margin: 1em 1em;
+  }
+  .create-task label{
+    font-size: 1em;
+  }
+
+  .create-task input,
+  .create-task textarea {
+    font-size: 1em;
+    padding: 0.5em;
+  }
+
+  .create-task button {
+    width: 100%;
+    max-width: 20em;
+    padding: 0.5em;
+
+  }
+}

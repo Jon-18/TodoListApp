@@ -1,0 +1,171 @@
+.todo-container{
+  display: flex;
+  justify-content: center;  
+  align-items: center;
+  color:#252525;
+
+}
+
+.todo-list{
+  width: 53em;
+  height: 40em;
+}
+
+.todo-preview{
+  cursor: pointer;
+  padding: 0.5em;
+  
+}
+
+.todo-preview a{
+  text-decoration: none;
+  color: #252525
+}
+
+.todo-preview:hover{
+  box-shadow: 5px 5px 10px 2px rgba(0, 0, 0, 0.3);
+}
+
+.todo-preview p{
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 20em;
+  
+}
+
+.todo-list h1{
+  text-align: left;
+  margin-bottom: 2em;
+}
+
+.todo-list input{
+  height: 3em;
+  width: 30em;
+  border-color: #252525;
+  border-top: none;
+  border-left: none;
+  border-right: none;
+  outline: none;
+  padding: 0.2em;
+}
+.todo-preview button{
+  padding: 1em;
+  margin-top: 0.5em;
+  margin-right: 5em;
+  cursor: pointer;
+  font-weight: bold;
+  background-color: transparent;
+  border-style: solid;
+  border-color: #252525;
+  border-radius: 1em;
+}
+
+.todo-preview .update-button:hover{
+  background-color: #252525;
+  color: rgb(240, 240, 240);
+  transition: 0.4s;
+}
+
+.todo-preview .delete-button:hover{
+  background-color: rgb(134, 0, 0);
+  border-color: rgb(240, 240, 240);;
+  color: rgb(240, 240, 240);
+  transition: 0.4s;
+}
+
+
+.todo-list p{
+  margin-top: 2em;
+}
+
+.modal-container{
+  position: fixed;
+  width: 40%;
+  height: 20%;
+  top: 0;
+  bottom: 0;
+  left:0;
+  right: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;  
+}
+
+.modal-container .modal-content{
+  
+  background: #fff;
+  position: relative;
+  text-align: center;
+  border-radius: 0.5em;
+  width: 50%;
+  height: 60%;
+  padding: 1em;
+}
+
+.modal-title{
+  display: flex;
+  justify-content: center;
+}
+
+.modal-title h2{
+  padding:0;
+  margin:0;
+  flex: 1;
+}
+
+.close-button{
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+}
+
+.image-close-button{
+  width: 1.8em;
+}
+
+
+@media (min-width: 344px) and (max-width: 720px) {
+
+.todo-container{
+  display: flex;
+  justify-content: center;  
+  align-items: center;
+  height: 100vh; 
+  width: 100vw;
+  color:#252525;
+  margin-left: 1em;
+  }
+
+.todo-list{
+  width: 100vw;;
+  height: 100vh;
+}
+
+.todo-list h1{
+  text-align: left;
+  
+}
+
+.todo-list input{
+  height: 3em;
+  width: 25em;
+  border-color: #252525;
+  border-top: none;
+  border-left: none;
+  border-right: none;
+  outline: none;
+  padding: 0.2em;
+
+}
+
+  .todo-list p{
+    margin-top: 2em;
+  }
+}
+
